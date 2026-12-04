@@ -1,0 +1,9 @@
+declare module "*.css";
+
+interface ImportMetaEnv {
+  readonly BASE_URL: string; // "/" or "/repo-name/" (set with VITE_BASE when building for GitHub Pages)
+  readonly VITE_API_URL?: string;
+  readonly VITE_SUPABASE_URL?: string;
+  readonly VITE_SUPABASE_ANON_KEY?: string;
+}
+interface ImportMeta { readonly env: ImportMetaEnv; }
